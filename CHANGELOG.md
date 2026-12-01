@@ -1,3 +1,10 @@
+## [2.2.1](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.2.0...2.2.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **android:** bump ioninappbrowser-android to 2.1.1 ([#82](https://github.com/OutSystems/cordova-outsystems-inappbrowser/issues/82)) ([799117d](https://github.com/OutSystems/cordova-outsystems-inappbrowser/commit/799117d68f1101f6862cd183f74e80b67a136297))
+
 # [2.2.0](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.1.2...2.2.0) (2026-10-12)
 
 
