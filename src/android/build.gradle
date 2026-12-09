@@ -41,3 +41,14 @@ android {
         exclude 'META-INF/LICENSE'
     }
 }
+
+// Cordova apps only get this file, so it writes its own R8 rules where clean won't remove them.
+// Gson builds these library types from the JS options, so R8 must keep their fields and constructor.
+def r8Rules = new File(rootDir, '.gradle/outsystems-inappbrowser-rules.pro')
+r8Rules.parentFile.mkdirs()
+r8Rules.text = '''-keep class com.outsystems.plugins.inappbrowser.osinappbrowserlib.models.OSIABBottomSheet { <init>(...); <fields>; }
+-keepclassmembers enum com.outsystems.plugins.inappbrowser.osinappbrowserlib.models.OSIABViewStyle { <fields>; }
+-keepclassmembers enum com.outsystems.plugins.inappbrowser.osinappbrowserlib.models.OSIABAnimation { <fields>; }
+-keepclassmembers enum com.outsystems.plugins.inappbrowser.osinappbrowserlib.models.OSIABToolbarPosition { <fields>; }
+'''
+android.buildTypes.release.proguardFile(r8Rules)
