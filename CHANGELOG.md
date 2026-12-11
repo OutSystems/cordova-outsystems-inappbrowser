@@ -1,3 +1,10 @@
+## [2.2.2](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.2.1...2.2.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **android:** keep Gson option types from R8 in system browser and web view ([#84](https://github.com/OutSystems/cordova-outsystems-inappbrowser/issues/84)) ([6240c8c](https://github.com/OutSystems/cordova-outsystems-inappbrowser/commit/6240c8c8c08c76a99fab8f1de2d671c6eb3c99f6))
+
 ## [2.2.1](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.2.0...2.2.1) (2026-12-01)
 
 
