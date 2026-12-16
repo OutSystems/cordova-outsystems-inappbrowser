@@ -2,7 +2,8 @@ const fs = require('fs');
 const xml2js = require('xml2js');
 
 module.exports = {
-  branches: ['main'],
+  // '2.x' is a maintenance branch: releases are limited to the 2.x range and must stay below main's first release.
+  branches: ['main', '2.x'],
   tagFormat: '${version}',  // semantic-release uses vX.Y.Z by default; but our cordova plugins expect X.Y.Z
   plugins: [
     [
