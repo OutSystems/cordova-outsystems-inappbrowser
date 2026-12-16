@@ -1,3 +1,24 @@
+## [2.2.3](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.2.2...2.2.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **android:** bump ioninappbrowser-android to 2.1.2 to fix FileProvider authority collision ([#83](https://github.com/OutSystems/cordova-outsystems-inappbrowser/issues/83)) ([81eefdb](https://github.com/OutSystems/cordova-outsystems-inappbrowser/commit/81eefdb2a57cffc928f4294caaf07d2a72727d1c))
+
+## [2.2.2](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.2.1...2.2.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **android:** keep Gson option types from R8 in system browser and web view ([#84](https://github.com/OutSystems/cordova-outsystems-inappbrowser/issues/84)) ([6240c8c](https://github.com/OutSystems/cordova-outsystems-inappbrowser/commit/6240c8c8c08c76a99fab8f1de2d671c6eb3c99f6))
+
+## [2.2.1](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.2.0...2.2.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **android:** bump ioninappbrowser-android to 2.1.1 ([#82](https://github.com/OutSystems/cordova-outsystems-inappbrowser/issues/82)) ([799117d](https://github.com/OutSystems/cordova-outsystems-inappbrowser/commit/799117d68f1101f6862cd183f74e80b67a136297))
+
 # [2.2.0](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.1.2...2.2.0) (2026-10-12)
 
 
