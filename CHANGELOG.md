@@ -1,3 +1,10 @@
+## [2.2.3](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.2.2...2.2.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **android:** bump ioninappbrowser-android to 2.1.2 to fix FileProvider authority collision ([#83](https://github.com/OutSystems/cordova-outsystems-inappbrowser/issues/83)) ([81eefdb](https://github.com/OutSystems/cordova-outsystems-inappbrowser/commit/81eefdb2a57cffc928f4294caaf07d2a72727d1c))
+
 ## [2.2.2](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.2.1...2.2.2) (2026-12-11)
 
 
