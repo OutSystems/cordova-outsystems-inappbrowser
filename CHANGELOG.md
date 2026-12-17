@@ -1,3 +1,15 @@
+# [3.0.0](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.2.3...3.0.0) (2026-12-17)
+
+
+### Bug Fixes
+
+* **android:** remove location permissions from plugin ([#81](https://github.com/OutSystems/cordova-outsystems-inappbrowser/issues/81)) ([592d74a](https://github.com/OutSystems/cordova-outsystems-inappbrowser/commit/592d74aa0b87c7020e734453f27fbd3a54198b79))
+
+
+### BREAKING CHANGES
+
+* **android:** This plugin version no longer declares `ACCESS_COARSE_LOCATION` nor  `ACCESS_FINE_LOCATION`. If you require location access in webpages opened in the InAppBrowser's WebView, you may need to add those permissions to your app's `AndroidManifest.xml`, which can be done via a new plugin, or Extensibility Configuration / Build Action (ODC Capacitor Only).
+
 ## [2.2.3](https://github.com/OutSystems/cordova-outsystems-inappbrowser/compare/2.2.2...2.2.3) (2026-12-16)
 
 
